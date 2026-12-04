@@ -58,4 +58,4 @@ The server capabilities can be modified there.
 
 ---
 
-This code can be deployed by pushing to GitHub and then deploying via [smithery.ai/new](https://smithery.ai/new)
+*(Note: `smithery.ai/account/api-keys` and `smithery.ai/new` currently return HTTP 404 following Smithery's shutdown.)* If you prefer a hosted remote Streamable HTTP endpoint for arXiv without running locally, see [Universal MCP for arXiv](https://universalmcp.app/mcp/arxiv) (`https://api.universalmcp.app/mcp/arxiv`).
